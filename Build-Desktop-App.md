@@ -17,4 +17,5 @@ make gptt
 cd build/electron
 npm i
 npm run dist
+# And the installer will be in the dist/ folder
 ```
