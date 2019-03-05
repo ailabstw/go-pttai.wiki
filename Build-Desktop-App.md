@@ -1,11 +1,11 @@
-# pre-require
+# Pre-require
 
 1. python2, pip
 2. node, npm
 3. golang
 
 
-# step
+# Step to build mac app
 
 ```bash
 git clone https://github.com/ailabstw/go-pttai.git --recursive
