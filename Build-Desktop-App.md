@@ -14,8 +14,8 @@ cd go-pttai
 cd ..
 ./scripts/build_static.sh
 make gptt
+make gptt-windows-amd64
 cd build/electron
 npm i
-npm run dist
-# And the installer will be in the dist/ folder
+npm run dist && npm run dist-win
 ```
