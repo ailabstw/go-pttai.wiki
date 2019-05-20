@@ -10,7 +10,8 @@
 ```bash
 git clone https://github.com/ailabstw/go-pttai.git --recursive
 cd go-pttai
-./scripts/setup.sh
+cd pttai.js
+yarn
 cd ..
 ./scripts/build_static.sh
 make gptt
